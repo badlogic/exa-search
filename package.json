@@ -1,0 +1,11 @@
+{
+	"name": "exa-search",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Token-efficient Exa search tools for AI agents",
+	"author": "Mario Zechner",
+	"license": "MIT",
+	"dependencies": {
+		"exa-js": "^1.0.11"
+	}
+}
